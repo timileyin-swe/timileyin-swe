@@ -2,11 +2,11 @@
 
 ## About
 
-I’m a Computer Science student at Covenant University. I have strong Power BI skills in data analysis and visualization. I build tools around questions I actually ask: where did my money go this month, and which internship applications have reached the interview stage?
+I’m a Computer Science student at Covenant University. I also work with data: [AgriLink Analytics](https://github.com/timileyin-swe/agrilink-analytics) validates synthetic delivery records and loads them into PostgreSQL, with a Power BI report planned. I build tools around questions I actually ask: where did my money go this month, and which internship applications have reached the interview stage?
 
 <table>
 <tr><th align="left">Focus</th><td>Python backend development and cloud software engineering</td></tr>
-<tr><th align="left">Current build</th><td><a href="https://github.com/timileyin-swe/job-application-api">Job Application API</a> · FastAPI, SQLite and automated tests</td></tr>
+<tr><th align="left">Current build</th><td><a href="https://github.com/timileyin-swe/job-application-api">Job Application API</a> · FastAPI, SQLite or PostgreSQL, and automated tests</td></tr>
 <tr><th align="left">Learning</th><td>PostgreSQL, then deploying an API with persistent data</td></tr>
 <tr><th align="left">Open to</th><td>My first software engineering internship</td></tr>
 </table>
@@ -32,10 +32,14 @@ I’m a Computer Science student at Covenant University. I have strong Power BI 
 
 ### [Job Application API](https://github.com/timileyin-swe/job-application-api)
 
-A FastAPI service for recording applications and following them from application to offer. SQLite stores the records, and GitHub Actions runs the API tests on pull requests.
+A FastAPI service for recording applications and following them from application to offer. It uses SQLite locally and PostgreSQL when hosted, and GitHub Actions runs the API tests on pull requests.
 
 **Try it locally:** Open `/docs`, add two applications, and move one to `interview`. Then call `GET /reports/status-counts` to see how the totals change. [Setup and examples](https://github.com/timileyin-swe/job-application-api#readme) · [Test runs](https://github.com/timileyin-swe/job-application-api/actions/workflows/api-tests.yml)
 
 ### [Python Expense Tracker](https://github.com/timileyin-swe/python-expense-tracker)
 
 A command-line tool for recording expenses, reviewing monthly spending, and exporting records to CSV. It stores amounts as whole kobo so spending totals stay exact.
+
+### [AgriLink Analytics](https://github.com/timileyin-swe/agrilink-analytics)
+
+A Python and PostgreSQL pipeline that checks synthetic tomato and pepper delivery records before loading them. A SQL view calculates spoilage for each delivery; the Power BI report comes next.
