@@ -30,6 +30,10 @@ I’m a Computer Science student at Covenant University. I also work with data: 
 
 ## Selected projects
 
+### [Uptime Monitor](https://github.com/timileyin-swe/uptime-monitor)
+
+A service that checks websites on a schedule and records outages, with a built-in status page. A FastAPI API and a separate background worker share a PostgreSQL database, and GitHub Actions tests the code and the Docker setup. [How it works](https://github.com/timileyin-swe/uptime-monitor#how-it-works) · [Test runs](https://github.com/timileyin-swe/uptime-monitor/actions/workflows/ci.yml)
+
 ### [Job Application API](https://github.com/timileyin-swe/job-application-api)
 
 A FastAPI service for recording applications and following them from application to offer. It uses SQLite locally and PostgreSQL when hosted, and GitHub Actions runs the API tests on pull requests.
