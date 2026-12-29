@@ -34,6 +34,10 @@ I’m a Computer Science student at Covenant University. I also work with data: 
 
 A service that checks websites on a schedule and records outages, with a built-in status page. A FastAPI API and a separate background worker share a PostgreSQL database, and GitHub Actions tests the code and the Docker setup. [How it works](https://github.com/timileyin-swe/uptime-monitor#how-it-works) · [Test runs](https://github.com/timileyin-swe/uptime-monitor/actions/workflows/ci.yml)
 
+### [Customer Retention and Revenue (Power BI)](https://github.com/timileyin-swe/customer-retention-power-bi)
+
+A four-page Power BI report on about 1 million real retail sales records. It shows how revenue is growing, how many new customers come back, and which valuable customers are slipping away. The cleaning steps are tested, and one of them removes 22,523 rows that were repeated across two yearly sheets. [Findings](https://github.com/timileyin-swe/customer-retention-power-bi#what-it-found) · [Data model](https://github.com/timileyin-swe/customer-retention-power-bi#data-model)
+
 ### [Job Application API](https://github.com/timileyin-swe/job-application-api)
 
 A FastAPI service for recording applications and following them from application to offer. It uses SQLite locally and PostgreSQL when hosted, and GitHub Actions runs the API tests on pull requests.
